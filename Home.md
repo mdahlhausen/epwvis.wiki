@@ -1,0 +1,121 @@
+# Weather Data Wiki
+
+## Why We Care About Weather
+ - appropriate design
+ - accounting for the future
+ - accounting for urban environments
+ - peak and resiliency
+ 
+## Types of weather files
+- Design Days (.ddy)
+- TMY,TMY2,TMY3 (.epw)
+- TMY3,TMY5,TMY7,TMY10 (.epw)
+- XMY (.epw)
+- AMY (.epw)
+
+## Design Day Weather
+- ASHRAE 2013 Design Conditions Definitions in E+ format: [Annual](http://energyplus.helpserve.com/knowledgebase/article/View/129/47/design-conditions-definitions-annual-for-all-ashrae-2013-design-condition-locations), [Monthly](http://energyplus.helpserve.com/knowledgebase/article/View/130/47/design-conditions-definitions-monthly-all-regions-for-all-ashrae-2013-design-condition-locations)
+- ASHRAE 2009 Design Data .ddy files are distributed with TMY3 data for that location, if available.
+
+## Future weather files
+Climate change is moving fast enough that TMY3 datasets will no longer be valid for loads or energy modeling several decades out.
+Future weather is predicted by using a global circulation model (GCM) at fine resolution, and simulating future weather.
+  
+- (**$**) [WeatherShift](http://www.weather-shift.com/) Generates future weather files for 250 cities at 2020, 2050, and 2080, and will soon have design days as well.  It makes these files from the TMY3 file by a scaling factor derived from 14 GCM models running the RCP 8.5 scenario of the IPCC.
+
+- (**Free**) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) The climate change world weather file generator (CCWorldWeatherGen) allows you to generate climate change weather files for world-wide locations ready for use in building performance simulation programs.
+
+- From ASHRAE HOF 2013:
+    - The results, averaged over all locations,are as follows:
+        - The 99.6% annual dry-bulb temperature increased 2.74°F
+        - The 0.4% annual dry-bulb increased 1.42°F
+        - Annual dew point increased by 0.99°F
+        - Heating degree-days (base 65°F) decreased by 427°F-days
+        - Cooling degree-days (base 50°F) increased by 245°F-days
+
+## Urban climate weather adjustments
+- [Urban weather generator](http://urbanmicroclimate.scripts.mit.edu/index.php) (**requires Matlab**)
+
+## Weather File Sources
+- [epwmap](http://mostapharoudsari.github.io/epwmap/), a nice version of official DOE website [EnergyPlus Weather Data](https://energyplus.net/weather)
+- (**$**) [Weather Analytics](http://www.weatheranalytics.com/wa/) - sells AMY, TMY3, TMY5, TMY7, TMY10 and XMY data (*must purchase through IES-VE*). Location specific; does not have to be a commercial weather station location.
+- (**$**) [White Box Technologies](http://weather.whiteboxtechnologies.com/)
+- (**$**) [Weather Source](http://weather-source.com/)
+- (**$**) [WeatherShift](http://www.weather-shift.com/) - get future weather data
+- (**$**) California Climate zone weather is available in the T24 data distributed with CBECC-COM.
+
+## Weather Analysis Tools
+- (**Free**) [Ladybug](http://www.grasshopper3d.com/group/ladybug)
+- (**Free**) [DView](https://beopt.nrel.gov/downloadDView)
+- (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - free, standalone software for generating many design options for weather files
+- (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/)
+- (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report base on epw weather files across the globe
+- (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days
+- (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html)
+- (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and downloads as a .pdf
+- (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files
+- (**Free**) [epwvis-compare](http://jess.ensims.com/epw_compare.html) epwvis, but compares weather files
+- (**Free**) [WeatherSpark](https://weatherspark.com/) - Wonderful site for current weather. (*graphics are now discontinued.  Died a slow death from unsupported flash libraries :cry: )
+- (**$**) IES excel macro
+
+## Types of Weather Analysis / Graphics
+- line chart
+- heat map
+- psychrometric chart
+- area plot (cold, comfortable)
+- stereogram for sun
+- windrose
+- Mahoney analysis
+- universal thermal comfort index (UTCI)
+- thermal autonomy
+
+## Relevant reports
+- [Does it Matter Which Weather Data You Use in Energy Simulations?](http://aceee.org/files/proceedings/1996/data/papers/SS96_Panel4_Paper19.pdf)
+ - Drury B. Crawley. 1998. ["Which Weather Data Should You Use for Energy Simulations of Commercial Buildings?"](https://energyplus.net/sites/all/modules/custom/weather/weather_files/whichweatherdatashouldyouuseforenergysimulations.pdf) in ASHRAE Transactions, pp. 498-515, Vol. 104, Pt. 2. Atlanta: ASHRAE.
+- ASHRAE HOF Chp.14 Climatic Design Information.
+- Wilcox, S., and W. Marion. 2008. Users manual for TMY3 data sets. Technical Report NREL/TP-581-43156. National Renewable Energy Laboratory,
+Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://www.nrel.gov/docs/fy08osti/43156.pdf).
+- NREL. 2011. National solar radiation database, 1991-2010 update: User’s manual. Technical Report NREL/TP-581-41364. National Renewable Energy Laboratory, Golden, CO. Available at [http:// rredc.nrel.gov/solar/old_data/nsrdb/1991-2010/](http://rredc.nrel.gov/solar/old_data/nsrdb/1991-2010/).
+
+## Relevant Unmet Hours posts
+- [12-month load calculation in EnergyPlus](https://unmethours.com/question/16146/12-month-load-calculation-in-energyplus/)
+- [What are the available sources for historical weather data?](https://unmethours.com/question/1/what-are-the-available-sources-for-historical-weather-data/)
+- [What is the best way to create an EPW weather file from real data?](https://unmethours.com/question/8598/what-is-the-best-way-to-create-an-epw-weather-file-from-real-data/)
+- [How to generate a DDY file for Openstudio/Energyplus](https://unmethours.com/question/1662/how-to-generate-a-ddy-file-for-openstudioenergyplus/)
+- [OpenStudio weather file design days](https://unmethours.com/question/17053/openstudio-weather-file-design-days/)
+
+## Revelant code resources:
+- [EPW file format description](http://bigladdersoftware.com/epx/docs/8-3/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
+- [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files
+- [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
+- [empsy](http://klimaat.ca/emspy/) - make your own weather files by simulating the world!
+- [epwvis](https://github.com/mdahlhausen/epwvis) - javascript for parsing EPW files
+
+## Ongoing weather research
+- ASHRAE 1561-RP "PROCEDURES TO ADJUST OBSERVED CLIMATIC DATA FOR REGIONAL OR MESOSCALE CLIMATIC VARIATIONS"
+- ASHRAE 1699-RP "UPDATE CLIMATIC DESIGN DATA IN CHAPTER 14 OF THE 2017 HANDBOOK OF FUNDAMENTALS"
+
+## Process for weather data
+- Always plot it to make sure the data is clean.  There are some known issues with TMY3 files, e.g. Minneapolis
+- Pick closest weather in time, and then location
+- Be cautious if simulation weather is more extreme than design days - you may get unmet hours / undersized equipment
+- Get annual ddy files, and include other months for cooling
+
+## More to include
+ - [Weather Data for Energy Modeling](http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
+ - See Diego Ibarra's [Climate Analysis Workshop slides](http://isites.harvard.edu/fs/docs/icb.topic549967.files/Weather%20Tool%20Workshop%202009.pdf)
+ - [6205 Environmental Technologies in Buildings L2](http://isites.harvard.edu/fs/docs/icb.topic882838.files/L02.6205.MeasuringClimate.pdf)
+ - [6205 Environmental Technologies in Buildings L3](http://isites.harvard.edu/fs/docs/icb.topic882838.files/L03.6205.Where%20is%20the%20Sun_Shading.pdf)
+ - [Autodesk Climate & Site Analysis Wiki](http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis)
+ - [Autodesk](http://sustainabilityworkshop.autodesk.com/buildings/ecotect-vasari-climate-analysis)
+ - [Autodesk](http://auworkshop.autodesk.com/library/vasari-ecotect-workflows/climate-analysis-vasari-ecotect)
+ - [Autodesk](http://auworkshop.autodesk.com/library/vasari-ecotect-workflows/sources-climate-data?language=en)
+ - [Hunts point example](http://sustainabilityworkshop.autodesk.com/project-gallery/hunts-point-revival-example-climate-analysis-and-adaptive-re-use)
+
+## Contributors 
+ - Matthew Dahlhausen - Integral Group, Inc.
+ - Stefan Gracik - Integral Group, Inc.
+ - Ken Takahashi - Integral Group, Inc.
+ - Neil Bulger - Integral Group, Inc.
+
+*markdown syntax for web*
