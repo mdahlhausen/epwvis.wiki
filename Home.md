@@ -4,7 +4,7 @@
  - appropriate design
  - accounting for the future
  - accounting for urban environments
- - peak and resiliency
+ - peak load design and resiliency
  
 ## Types of weather files
 - Design Days (.ddy)
