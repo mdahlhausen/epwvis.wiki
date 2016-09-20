@@ -84,7 +84,7 @@ Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://ww
 - [How to generate a DDY file for Openstudio/Energyplus](https://unmethours.com/question/1662/how-to-generate-a-ddy-file-for-openstudioenergyplus/)
 - [OpenStudio weather file design days](https://unmethours.com/question/17053/openstudio-weather-file-design-days/)
 
-## Revelant code resources:
+## Relevant code resources:
 - [EPW file format description](http://bigladdersoftware.com/epx/docs/8-3/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
 - [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files
 - [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
