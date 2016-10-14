@@ -34,7 +34,7 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
         - Cooling degree-days (base 50°F) increased by 245°F-days
 
 ## Urban climate weather adjustments
-- [Urban weather generator](http://urbanmicroclimate.scripts.mit.edu/index.php) (**requires Matlab**)
+- (**Free**) [Urban weather generator](http://urbanmicroclimate.scripts.mit.edu/index.php). Also [available on Github](https://github.com/hansukyang/UWG_Matlab).(**requires Matlab**)
 
 ## Weather File Sources
 - [epwmap](http://mostapharoudsari.github.io/epwmap/), a nice version of official DOE website [EnergyPlus Weather Data](https://energyplus.net/weather)
@@ -45,18 +45,18 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
 - (**$**) California Climate zone weather is available in the T24 data distributed with CBECC-COM.
 
 ## Weather Analysis Tools
-- (**Free**) [Ladybug](http://www.grasshopper3d.com/group/ladybug)
+- (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files.
+- (**Free**) [epwvis-compare](http://jess.ensims.com/epw_compare.html) epwvis, but compares weather files.
+- (**Free**) [WeatherSpark](https://weatherspark.com/) - Wonderful site for weather. (*current graphics are now discontinued.  Died a slow death from unsupported flash libraries :cry: ) But the historical tab for locations has very nice graphical and textual summaries of climate.
+- (**Free**) [Ladybug](http://www.grasshopper3d.com/group/ladybug) Ladybug is a free and open source environmental plugin for Grasshopper to help designers create an environmentally-conscious architectural design.  The first step is weather data analysis.
 - (**Free**) [Dragonfly](https://github.com/chriswmackey/Dragonfly) Warp climate files based on either satellite data, urban morphology parameters, or future climate change scenarios.
 - (**Free**) [DView](https://beopt.nrel.gov/downloadDView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
-- (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - free, standalone software for generating many design options for weather files
-- (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/)
-- (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report base on epw weather files across the globe
-- (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days
-- (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html)
-- (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and downloads as a .pdf
-- (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files
-- (**Free**) [epwvis-compare](http://jess.ensims.com/epw_compare.html) epwvis, but compares weather files
-- (**Free**) [WeatherSpark](https://weatherspark.com/) - Wonderful site for current weather. (*graphics are now discontinued.  Died a slow death from unsupported flash libraries :cry: )
+- (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - free, standalone software for generating many design options for weather files.
+- (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/) Elements is a free, open-source, cross-platform software tool for creating and editing custom weather files for building energy modeling.
+- (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report based on .epw weather files across the globe.
+- (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days.
+- (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
+- (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and generates a downloadable .pdf report.
 - (**$**) IES excel macro
 
 ## Types of Weather Analysis / Graphics
@@ -64,7 +64,7 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
 - heat map
 - psychrometric chart
 - area plot (cold, comfortable)
-- stereogram for sun
+- solar stereogram
 - windrose
 - Mahoney analysis
 - universal thermal comfort index (UTCI)
@@ -82,7 +82,7 @@ Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://ww
 - [12-month load calculation in EnergyPlus](https://unmethours.com/question/16146/12-month-load-calculation-in-energyplus/)
 - [What are the available sources for historical weather data?](https://unmethours.com/question/1/what-are-the-available-sources-for-historical-weather-data/)
 - [What is the best way to create an EPW weather file from real data?](https://unmethours.com/question/8598/what-is-the-best-way-to-create-an-epw-weather-file-from-real-data/)
-- [How to generate a DDY file for Openstudio/Energyplus](https://unmethours.com/question/1662/how-to-generate-a-ddy-file-for-openstudioenergyplus/)
+- [How to generate a DDY file for OpenStudio/Energyplus](https://unmethours.com/question/1662/how-to-generate-a-ddy-file-for-openstudioenergyplus/)
 - [OpenStudio weather file design days](https://unmethours.com/question/17053/openstudio-weather-file-design-days/)
 
 ## Relevant code resources:
@@ -98,9 +98,9 @@ Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://ww
 
 ## Process for weather data
 - Always plot it to make sure the data is clean.  There are some known issues with TMY3 files, e.g. Minneapolis
-- Pick closest weather in time, and then location
+- Pick most recent weather, and then nearest location
 - Be cautious if simulation weather is more extreme than design days - you may get unmet hours / undersized equipment
-- Get annual ddy files, and include other months for cooling
+- Get annual .ddy files, and include other months for cooling
 
 ## More to include
  - [Weather Data for Energy Modeling](http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
