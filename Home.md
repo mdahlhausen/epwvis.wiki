@@ -51,13 +51,13 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
 - (**Free**) [Ladybug](http://www.grasshopper3d.com/group/ladybug) Ladybug is a free and open source environmental plugin for Grasshopper to help designers create an environmentally-conscious architectural design.  The first step is weather data analysis.
 - (**Free**) [Dragonfly](https://github.com/chriswmackey/Dragonfly) Warp climate files based on either satellite data, urban morphology parameters, or future climate change scenarios.
 - (**Free**) [DView](https://beopt.nrel.gov/downloadDView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
-- (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - free, standalone software for generating many design options for weather files.
+- (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - standalone software for generating many design options for weather files. [Architects seem to really like](http://www.aiatopten.org/) the design strategies overlay on the psychrometric chart.  
 - (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/) Elements is a free, open-source, cross-platform software tool for creating and editing custom weather files for building energy modeling.
 - (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report based on .epw weather files across the globe.
 - (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days.
 - (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
 - (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and generates a downloadable .pdf report.
-- (**$**) IES excel macro
+- (**$ :angry:**) IES excel macro
 
 ## Types of Weather Analysis / Graphics
 - line chart
