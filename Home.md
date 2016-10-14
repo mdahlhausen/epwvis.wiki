@@ -46,8 +46,8 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
 
 ## Weather Analysis Tools
 - (**Free**) [Ladybug](http://www.grasshopper3d.com/group/ladybug)
-- (**Free**) [Dragonfly](https://github.com/chriswmackey/Dragonfly)
-- (**Free**) [DView](https://beopt.nrel.gov/downloadDView)
+- (**Free**) [Dragonfly](https://github.com/chriswmackey/Dragonfly) Warp climate files based on either satellite data, urban morphology parameters, or future climate change scenarios.
+- (**Free**) [DView](https://beopt.nrel.gov/downloadDView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
 - (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - free, standalone software for generating many design options for weather files
 - (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/)
 - (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report base on epw weather files across the globe
