@@ -20,6 +20,8 @@
 ## Future weather files
 Climate change is moving fast enough that TMY3 datasets will no longer be valid for loads or energy modeling several decades out.
 Future weather is predicted by using a global circulation model (GCM) at fine resolution, and simulating future weather.
+
+There are two ways to generate: (1) morphing and (2) probabilistic generation from climate model.
   
 - (**$**) [WeatherShift](http://www.weather-shift.com/) Generates future weather files for 250 cities at 2020, 2050, and 2080, and will soon have design days as well.  It makes these files from the TMY3 file by a scaling factor derived from 14 GCM models running the RCP 8.5 scenario of the IPCC.
 
