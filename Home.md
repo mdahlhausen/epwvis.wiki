@@ -25,6 +25,8 @@ Future weather is predicted by using a global circulation model (GCM) at fine re
 
 - (**Free**) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) The climate change world weather file generator (CCWorldWeatherGen) allows you to generate climate change weather files for world-wide locations ready for use in building performance simulation programs.
 
+- (**Free, Data only***) [NARCCAP](http://www.narccap.ucar.edu/) Future weather data for different climate scenarios. Need to translate into .epw format.
+
 - From ASHRAE HOF 2013:
     - The results, averaged over all locations,are as follows:
         - The 99.6% annual dry-bulb temperature increased 2.74°F
