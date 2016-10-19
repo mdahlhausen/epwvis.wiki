@@ -58,7 +58,8 @@ There are two ways to generate: (1) morphing and (2) probabilistic generation fr
 - (**Free**) [ClimateConsultant](http://www.energy-design-tools.aud.ucla.edu/climate-consultant/request-climate-consultant.php) - standalone software for generating many design options for weather files. [Architects seem to really like](http://www.aiatopten.org/) the design strategies overlay on the psychrometric chart.  
 - (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/) Elements is a free, open-source, cross-platform software tool for creating and editing custom weather files for building energy modeling.
 - (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report based on .epw weather files across the globe.
-- (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days.
+- (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days. Only goes back 36 months for monthly data.  If you want to go back farther, go to the source:
+- (**Free**)[Weather Underground](https://www.wunderground.com/) - Despite the name, this site has lots of above-ground weather data for lots of hyper-local locations, extending back for as long as a station has existed. Good visualizations too.
 - (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
 - (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and generates a downloadable .pdf report.
 - (**$ :angry:**) IES excel macro
