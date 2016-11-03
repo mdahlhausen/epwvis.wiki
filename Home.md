@@ -47,7 +47,7 @@ There are two ways to generate: (1) morphing and (2) probabilistic generation fr
 - (**$**) [Weather Source](http://weather-source.com/)
 - (**$**) [WeatherShift](http://www.weather-shift.com/) - get future weather data
 - (**$**) California Climate zone weather is available in the T24 data distributed with CBECC-COM.
-- (**Free/$**) [WeatherUnderground](https://www.wunderground.com/weather/api) Weather underground has historical weather data going back several years for many stations.  There is an API which is free for 500 API calls per day with a max of 10 per minute. You can make your own script to fetch data, see: [this stackexchange post](http://opendata.stackexchange.com/questions/4242/historical-weather-data) for an example.
+- (**Free/$**) [WeatherUnderground](https://www.wunderground.com/weather/api) has historical weather data going back several years for many stations.  There is an API which is free for 500 API calls per day with a max of 10 per minute. You can make your own script to fetch data, see: [this stackexchange post](http://opendata.stackexchange.com/questions/4242/historical-weather-data) for an example.
 
 ## Weather Analysis Tools
 - (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files.
