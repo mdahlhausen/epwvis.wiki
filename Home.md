@@ -63,7 +63,8 @@ There are two ways to generate: (1) morphing and (2) probabilistic generation fr
 - (**Free**) [Weather Underground](https://www.wunderground.com/) - Despite the name, this site has lots of above-ground weather data for lots of hyper-local locations, extending back for as long as a station has existed. Good visualizations too.
 - (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
 - (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and generates a downloadable .pdf report.
-- (**$ :angry:**) IES excel macro
+- (**$**) [Climate Tool](http://www.climate-tool.com/en/links.html) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
+- (**$**) IES excel macro
 
 ## Types of Weather Analysis / Graphics
 - line chart
