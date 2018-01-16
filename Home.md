@@ -63,7 +63,7 @@ There are two ways to generate: (1) morphing and (2) probabilistic generation fr
 - (**Free**) [klimmat](http://epw.klimaat.ca/) - pdf report based on .epw weather files across the globe.
 - (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days. Only goes back 36 months for monthly data.  If you want to go back farther, go to the source:
 - (**Free**) [Weather Underground](https://www.wunderground.com/) - Despite the name, this site has lots of above-ground weather data for lots of hyper-local locations, extending back for as long as a station has existed. Good visualizations too.
-- (**Free**) [LMNts architects](https://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
+- (**Free**) [LMNts architectshttps://web.archive.org/web/20151114233208/http://lmnarchitects.com/tech-studio/wp-content/uploads/sites/4/2014/04/Climate/epw-6hour.html) parallel coordinates for analyzing components of weather data.
 - (**Free**) [ODS Wind Rose](https://www.ods-engineering.com/tools/weather/) Generates wind roses from an .epw file and generates a downloadable .pdf report.
 - (**$**) [Climate Tool](http://www.climate-tool.com/en/links.html) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
 - (**$**) IES excel macro
