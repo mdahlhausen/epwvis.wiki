@@ -95,7 +95,7 @@ Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://ww
 - [OpenStudio weather file design days](https://unmethours.com/question/17053/openstudio-weather-file-design-days/)
 
 ## Relevant code resources:
-- [EPW file format description](http://bigladdersoftware.com/epx/docs/8-3/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
+- [EPW file format description](https://bigladdersoftware.com/epx/docs/8-9/auxiliary-programs/energyplus-weather-file-epw-data-dictionary.html)
 - [pyepw](https://github.com/rbuffat/pyepw) - python script for parsing EPW files
 - [ladybug parser](https://github.com/ladybug-analysis-tools/ladybug/blob/master/ladybug/epw.py) - script that processes epw files in python for Ladybug
 - [empsy](http://klimaat.ca/emspy/) - make your own weather files by simulating the world!
