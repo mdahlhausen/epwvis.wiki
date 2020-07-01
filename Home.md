@@ -22,8 +22,10 @@
 Climate change is moving fast enough that TMY3 datasets will no longer be valid for loads or energy modeling several decades out.
 Future weather is predicted by using a global circulation model (GCM) at fine resolution, and simulating future weather.
 
-There are two ways to generate: (1) morphing and (2) probabilistic generation from climate model.
-  
+There are two ways to generate future weather files.  *Morphing* approaches use an existing weather file and shift each hourly temperature up by a fixed amount, and then adjust humidity accordingly properties .  *Probabilistic* approaches use a weather simulator to generate an ensemble of future weather files and then pick representative ones from the ensemble.  Probabilistic approaches capture how climate change influences the length and severity of heat waves, droughts, cold spells, and other weather and is the preferred approach.
+
+- (**$, Free if you provide data**) [Indra](https://github.com/paragrastogi/SyntheticWeather) Create synthetic weather time series from a short weather record of at least one year.
+ 
 - (**$**) [WeatherShift](http://www.weather-shift.com/) Generates future weather files for 250 cities at 2020, 2050, and 2080, and will soon have design days as well.  It makes these files from the TMY3 file by a scaling factor derived from 14 GCM models running the RCP 8.5 scenario of the IPCC.
 
 - (**Free**) [CCWorldWeatherGen](http://www.energy.soton.ac.uk/ccworldweathergen/) The climate change world weather file generator (CCWorldWeatherGen) allows you to generate climate change weather files for world-wide locations ready for use in building performance simulation programs.
