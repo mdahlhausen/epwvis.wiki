@@ -113,15 +113,9 @@ Golden, CO. Available at [http://www.nrel.gov/docs/fy08osti/43156.pdf](http://ww
 - Use annual design conditions for both heating and cooling from the .ddy files and add monthly cooling design conditions as well.  This is important for buildings that have peak cooling driven by solar heat gain rather than dry bulb temperature, occurring in shoulder season months with a lower solar angle.
 
 ## Workshops, coursework, and additional resources
- - [Weather Data for Energy Modeling](http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
- - See Diego Ibarra's [Climate Analysis Workshop slides](http://isites.harvard.edu/fs/docs/icb.topic549967.files/Weather%20Tool%20Workshop%202009.pdf)
- - [6205 Environmental Technologies in Buildings L2](http://isites.harvard.edu/fs/docs/icb.topic882838.files/L02.6205.MeasuringClimate.pdf)
- - [6205 Environmental Technologies in Buildings L3](http://isites.harvard.edu/fs/docs/icb.topic882838.files/L03.6205.Where%20is%20the%20Sun_Shading.pdf)
- - [Autodesk Climate & Site Analysis Wiki](http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis)
- - [Autodesk](http://sustainabilityworkshop.autodesk.com/buildings/ecotect-vasari-climate-analysis)
- - [Autodesk](http://auworkshop.autodesk.com/library/vasari-ecotect-workflows/climate-analysis-vasari-ecotect)
- - [Autodesk](http://auworkshop.autodesk.com/library/vasari-ecotect-workflows/sources-climate-data?language=en)
- - [Hunts point example](http://sustainabilityworkshop.autodesk.com/project-gallery/hunts-point-revival-example-climate-analysis-and-adaptive-re-use)
+ - IBPSA USA webinar on [Weather Data for Energy Modeling](https://web.archive.org/web/20180331210429/http://www.formfollowsperformance.com/2016/01/webinar-weather-data-for-energy-modeling/)
+ - [Autodesk Climate & Site Analysis Wiki](https://web.archive.org/web/20161119155023/http://sustainabilityworkshop.autodesk.com/buildings/climate-site-analysis) demonstrates a climate analysis.  Autodesk Ecotect product is discontinued, so repeating this analysis will require another tool.
+ - Diego Ibarra's [Climate Analysis Workshop slides](https://web.archive.org/web/20140511195223/http://www.gsd.harvard.edu/research/gsdsquare/Publications/ClimateAnalysisWorkshop.pdf)
 
 ## Contributors 
  - Matthew Dahlhausen
