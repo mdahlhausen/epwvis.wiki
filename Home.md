@@ -44,7 +44,7 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 - (**Free**) [Urban weather generator](http://urbanmicroclimate.scripts.mit.edu/index.php). Also [available on Github](https://github.com/hansukyang/UWG_Matlab).(**requires Matlab**)
 
 ## Weather File Sources
-- [epwmap](http://mostapharoudsari.github.io/epwmap/), a nice version of official DOE website [EnergyPlus Weather Data](https://energyplus.net/weather)
+- (**Free**) [epwmap](http://mostapharoudsari.github.io/epwmap/), a nice version of official DOE website [EnergyPlus Weather Data](https://energyplus.net/weather)
 - (**Free**) [OneBuilding.org](http://climate.onebuilding.org/)
 - (**Free**) [Localized Actual Meteorological Year Files](https://energysystems.mech.utah.edu/laf/)
 - (**$**) [Weather Analytics](http://www.weatheranalytics.com/wa/) - sells AMY, TMY3, TMY5, TMY7, TMY10 and XMY data (*must purchase through IES-VE*). Location specific; does not have to be a commercial weather station location.
