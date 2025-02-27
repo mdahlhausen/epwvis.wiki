@@ -8,7 +8,7 @@
  
 ## Types of weather files
 - **Design Days (.ddy)** Design weather days used for sizing HVAC equipment.
-- **TMY, TMY2, TMY3 (.epw)** Typical Meteorological Year weather files.  TMY3 is the most common, and represents an average of 30 years of weather for a given location.  Used for energy simulations for energy efficiency improvements.
+- **TMY, TMY2, TMY3, TMYx (.epw)** Typical Meteorological Year weather files. Used for design and retrofit energy simulations. TMYx is the latest, available from [OneBuilding.org](http://climate.onebuilding.org/). TMYx has several timespans available for many locations. The last 15 years (2009-2023) is the most useful for design and modeling purposes. TMY3 was previously the most used weather data, representing an average of 30 years for a given location (typically 1976-2005), which may no longer represent typical climatic conditions in the present.  
 - **TMY3, TMY5, TMY7, TMY10 (.epw)** Typical Meteorological Year weather files, but from the last 3, 5, 7, or 10 years. The '3' in TMY3 has a different meaning in this case.  Useful for near term design and localized energy efficiency estimates.
 - **XMY (.epw)** Extreme Meteorological Year weather files, similar to TMY but taking extreme weather instead of average or representative weather.  Useful for resiliency simulation and guaranteeing net zero energy operation even in extreme years.
 - **AMY (.epw)** Annual Meteorological Year weather files.  Weather from a specific year, used for calibrating an energy model.
