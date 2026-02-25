@@ -60,6 +60,7 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 - (**Free**) [DView](https://github.com/NatLabRockies/wex/wiki/DView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
 - (**Free**) [Data View 2D](https://drajmarsh.bitbucket.io/data-view2d.html) A simple site for viewing EPW weather file data.
 - (**Free**) [Weather 3D](https://drajmarsh.bitbucket.io/weather-data.html) 3D plots of weather data from an EPW file with several features to explore it.
+- (**Free**) [Climate Tool](https://clima.cbe.berkeley.edu/explorer) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
 - (**Free**) [ClimaPlus](http://climaplusbeta.com/) An early design tool with graphics for outdoor and indoor conditions for naturally-ventilated and mixed-mode buildings.
 - (**Free**) [WeatherSpark](https://weatherspark.com/) Wonderful site for graphical and textual climate summaries.
 - (**Free**) [Ladybug](https://www.ladybug.tools/ladybug.html) Ladybug is a free and open source environmental plugin for Grasshopper to help designers create an environmentally-conscious architectural design.  The first step is weather data analysis.
@@ -68,7 +69,6 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 - (**Free**) [Elements](http://bigladdersoftware.com/projects/elements/) Elements is a free, open-source, cross-platform software tool for creating and editing custom weather files for building energy modeling.
 - (**Free**) [DegreeDays](http://www.degreedays.net/) - online tool for generating heating and cooling degree days. Only goes back 36 months for monthly data.
 - (**Free**) [Weather Underground](https://www.wunderground.com/) - Despite the name, this site has lots of above-ground weather data for lots of hyper-local locations, extending back for as long as a station has existed. Good visualizations too.
-- (**Free**) [Climate Tool](https://clima.cbe.berkeley.edu/explorer) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
 - (**Free**) [Climate Toolbox](https://climatetoolbox.org/) Lots of climate tools for analyzing climate data. Does not use .epw format. Includes graphics for agriculture, fire risk, and water.
 
 # Types of weather analysis and graphics
