@@ -57,12 +57,12 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 # Weather analysis tools
 - (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files.
 - (**Free**) [Climate Data for Buildings](https://www.climatedataforbuildings.eu/frame.html) another visualization tool for EPW files with a viewer and comparison tool.
-- (**Free**) [DView](https://github.com/NatLabRockies/wex/wiki/DView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
 - (**Free**) [Data View 2D](https://drajmarsh.bitbucket.io/data-view2d.html) A simple site for viewing EPW weather file data.
 - (**Free**) [Weather 3D](https://drajmarsh.bitbucket.io/weather-data.html) 3D plots of weather data from an EPW file with several features to explore it.
 - (**Free**) [Climate Tool](https://clima.cbe.berkeley.edu/explorer) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
 - (**Free**) [ClimaPlus](http://climaplusbeta.com/) An early design tool with graphics for outdoor and indoor conditions for naturally-ventilated and mixed-mode buildings.
 - (**Free**) [WeatherSpark](https://weatherspark.com/) Wonderful site for graphical and textual climate summaries.
+- (**Free**) [DView](https://github.com/NatLabRockies/wex/wiki/DView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
 - (**Free**) [Ladybug](https://www.ladybug.tools/ladybug.html) Ladybug is a free and open source environmental plugin for Grasshopper to help designers create an environmentally-conscious architectural design.  The first step is weather data analysis.
 - (**Free**) [Dragonfly](https://www.ladybug.tools/dragonfly.html) Warp climate files based on urban morphology parameters.
 - (**Free**) [ClimateConsultant](https://www.sbse.org/resources/climate-consultant) - standalone software for generating many design options for weather files. Has a nice design strategies overlay on the psychrometric chart.
