@@ -47,7 +47,8 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 # Weather file sources
 - (**Free**) [epwmap](https://www.ladybug.tools/epwmap/), a global map version of freely available weather data, including the [EnergyPlus Weather Data](https://energyplus.net/weather)
 - (**Free**) [OneBuilding.org](http://climate.onebuilding.org/)
-- (**Free**) [Localized Actual Meteorological Year Files](https://github.com/SSESLab/laf/blob/master/README.md)
+- (**Free**) [NASA Power](https://power.larc.nasa.gov/) has Actual Meteorological Year (AMY) files for any lat/long this century with an API
+- (**Free**) [Site Specific Energy Systems Lab]](https://github.com/SSESLab/laf/blob/master/README.md) has localized Actual Meteorological Year Files.
 - (**$**) [Weather Analytics](https://www.iesve.com/support/weatherfiles/athenium-analytics/order) - sells AMY, TMY3, TMY5, TMY7, TMY10 and XMY data (*must purchase through IES-VE*). Location specific; does not have to be a commercial weather station location.
 - (**$**) [White Box Technologies](http://weather.whiteboxtechnologies.com/)
 - (**$**) [Pelmorex](https://www.pelmorex.com/en/who-we-serve/businesses/) Local weather data.
