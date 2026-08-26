@@ -60,6 +60,7 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 # Weather analysis tools
 - (**Free**) [epwvis](https://mdahlhausen.github.io/epwvis/) Visualization and analysis tool for .epw files.
 - (**Free**) [Climate Data for Buildings](https://www.climatedataforbuildings.eu/frame.html) another visualization tool for EPW files with a viewer and comparison tool.
+- (**Free**) [EPW Insights](https://epwinsights.github.io/) similar graphics as epwvis, with some features for material analysis and future weather projection
 - (**Free**) [Data View 2D](https://drajmarsh.bitbucket.io/data-view2d.html) A simple site for viewing EPW weather file data.
 - (**Free**) [Weather 3D](https://drajmarsh.bitbucket.io/weather-data.html) 3D plots of weather data from an EPW file with several features to explore it.
 - (**Free**) [Climate Tool](https://clima.cbe.berkeley.edu/explorer) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
