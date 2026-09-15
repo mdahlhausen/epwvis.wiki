@@ -64,6 +64,7 @@ There are two ways to generate future weather files.  *Morphing* approaches use 
 - (**Free**) [Data View 2D](https://drajmarsh.bitbucket.io/data-view2d.html) A simple site for viewing EPW weather file data.
 - (**Free**) [Weather 3D](https://drajmarsh.bitbucket.io/weather-data.html) 3D plots of weather data from an EPW file with several features to explore it.
 - (**Free**) [Climate Tool](https://clima.cbe.berkeley.edu/explorer) Lots of cool tools for climate analysis, similar to ClimateConsultant, but with some more features.  Calculate potential for heating/cooling strategies, including: natural ventilation, night cooling, evaporative cooling, passive solar heating, and passive solar cooling.
+- (**Free**) [Climate Analyzer](https://building-climate-analyzer.streamlit.app/) simple charts for epw climate data, including design strategies.
 - (**Free**) [ClimaPlus](http://climaplusbeta.com/) An early design tool with graphics for outdoor and indoor conditions for naturally-ventilated and mixed-mode buildings.
 - (**Free**) [WeatherSpark](https://weatherspark.com/) Wonderful site for graphical and textual climate summaries.
 - (**Free**) [DView](https://github.com/NatLabRockies/wex/wiki/DView) A tool that can view and run basic statistics on weather files.  Developed by NREL as part of BeOpt library.
